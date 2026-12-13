@@ -34,7 +34,7 @@ if (returnRate > 10m)
 
 decimal finalCommission = originalCommission - commissionDeduction;
 
-decimal performanceBonus = 0m;
+decimal performanceBonus = 3000m;
 if (targetAchievement >= 150m && returnRate <= 5m)
 {
     performanceBonus = 2000m;

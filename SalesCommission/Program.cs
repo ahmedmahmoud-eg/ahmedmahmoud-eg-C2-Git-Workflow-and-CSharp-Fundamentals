@@ -80,6 +80,8 @@ if (isValid)
     Console.WriteLine("--------------------------------------------------");
     Console.WriteLine($"Gross Sales        : {grossSales:N2} EGP");
     Console.WriteLine($"Returned Products  : {returnedProducts:N2} EGP");
+        Console.WriteLine("        SALES COMMISSION REPORT");
+
     Console.WriteLine($"Net Sales          : {netSales:N2} EGP");
     Console.WriteLine($"Monthly Target     : {monthlyTarget:N2} EGP");
     Console.WriteLine($"Target Achievement : {targetAchievement:N2}%");

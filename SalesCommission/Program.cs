@@ -34,6 +34,13 @@ if (returnRate > 10m)
 
 decimal finalCommission = originalCommission - commissionDeduction;
 
+decimal performanceBonus = 0m;
+if (targetAchievement >= 150m && returnRate <= 5m)
+{
+    performanceBonus = 2000m;
+}
+
+
 bool isValid = true;
 string errorMessage = "";
 
@@ -82,7 +89,9 @@ if (isValid)
     Console.WriteLine($"Original Commission: {originalCommission:N2} EGP");
     Console.WriteLine($"Deduction          : {commissionDeduction:N2} EGP");
     Console.WriteLine($"Final Commission   : {finalCommission:N2} EGP");
+    Console.WriteLine($"Performance Bonus  : {performanceBonus:N2} EGP");
 }
+
 else
 {
     Console.WriteLine(errorMessage);

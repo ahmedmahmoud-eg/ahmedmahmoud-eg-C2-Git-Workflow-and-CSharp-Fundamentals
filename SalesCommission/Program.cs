@@ -70,6 +70,25 @@ else if (monthlyTarget <= 0)
     errorMessage = "Error: Monthly target must be greater than zero.";
 }
 
+    string performanceStatus = "";
+    if (targetAchievement >= 150m)
+    {
+        performanceStatus = "Outstanding";
+    }
+    else if (targetAchievement >= 100m)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (targetAchievement >= 50m)
+    {
+        performanceStatus = "Below Target";
+    }
+    else
+    {
+        performanceStatus = "Needs Improvement";
+    }
+
+
 if (isValid)
 {
     Console.WriteLine("==================================================");
@@ -90,6 +109,8 @@ if (isValid)
     Console.WriteLine($"Deduction          : {commissionDeduction:N2} EGP");
     Console.WriteLine($"Final Commission   : {finalCommission:N2} EGP");
     Console.WriteLine($"Performance Bonus  : {performanceBonus:N2} EGP");
+    Console.WriteLine($"Performance Status : {performanceStatus}");
+
 }
 
 else

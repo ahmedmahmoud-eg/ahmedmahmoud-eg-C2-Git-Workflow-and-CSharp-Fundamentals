@@ -89,7 +89,9 @@ if (isValid)
     Console.WriteLine($"Original Commission: {originalCommission:N2} EGP");
     Console.WriteLine($"Deduction          : {commissionDeduction:N2} EGP");
     Console.WriteLine($"Final Commission   : {finalCommission:N2} EGP");
+    Console.WriteLine($"Performance Bonus  : {performanceBonus:N2} EGP");
 }
+
 else
 {
     Console.WriteLine(errorMessage);
